@@ -191,6 +191,8 @@ rates_PR_SAnorm %>%
 ggsave(here("Output", "SA_normalized_rates.jpeg"), height = 6, width = 10)
 ```
 
+
+
 #### Photosynthesis + Respiration Plot, Dry Weight Normalized  
 ```{r}
 rates_PR_DWnorm %>% 
